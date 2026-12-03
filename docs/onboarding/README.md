@@ -11,7 +11,7 @@ reuniões. Leia na ordem abaixo.
 | 2 | [DEEPEVAL.md](DEEPEVAL.md) | 30 min | O que é o DeepEval e o G-Eval, como usamos como juiz automático e como ler os resultados |
 | 3 | [PROTOCOLO_SAEB.md](PROTOCOLO_SAEB.md) | 40 min | O protocolo v2.0 em linguagem direta: Saeb, células, critérios, análise e o que fazer em cada etapa |
 | 4 | [`../../protocolo_saeb/PROTOCOLO.md`](../../protocolo_saeb/PROTOCOLO.md) | 40 min | O desenho metodológico completo, com todas as justificativas |
-| 5 | [`../../CONTRIBUTING.md`](../../CONTRIBUTING.md) | 10 min | Fork, branch, commit e pull request |
+| 5 | [`../../CONTRIBUTING.md`](../../CONTRIBUTING.md) | 10 min | Criar o repositório próprio, branches, commits e regras do protocolo |
 
 ## Trilha sugerida para as primeiras semanas
 
@@ -20,7 +20,7 @@ Esta trilha é uma **sugestão**. Ajuste com a coordenação conforme o seu temp
 **Semana 1: entender e preparar**
 - [ ] Ler os documentos 1 a 3 da tabela acima.
 - [ ] Ler a ficha do modelo: [huggingface.co/eltonsarmanho/qwen3-4b-questoes-matematica](https://huggingface.co/eltonsarmanho/qwen3-4b-questoes-matematica).
-- [ ] Fazer o fork e clonar o repositório ([CONTRIBUTING.md](../../CONTRIBUTING.md)).
+- [ ] Criar o repositório próprio a partir deste ([CONTRIBUTING.md](../../CONTRIBUTING.md)).
 - [ ] Preparar o ambiente do protocolo (não baixa modelo nenhum):
 
 ```bash

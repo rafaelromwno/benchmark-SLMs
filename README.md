@@ -19,7 +19,7 @@ O repositório reúne duas frentes que se complementam:
 ```
 benchmark-SLMs/
 ├── README.md                  este arquivo
-├── CONTRIBUTING.md            como fazer fork, branch e pull request
+├── CONTRIBUTING.md            como criar o seu repositório e continuar o projeto
 ├── pyproject.toml             pacote benchmark_slms (comando benchmark-slms)
 ├── benchmark_slms/            código do benchmark (CLI, runner, avaliação, relatórios)
 ├── tests/                     testes do pacote (pytest, na raiz)
@@ -127,7 +127,7 @@ Para rodar, veja [`protocolo_saeb/README.md`](protocolo_saeb/README.md) e o guia
 | entender o protocolo SAEB passo a passo | [`docs/onboarding/PROTOCOLO_SAEB.md`](docs/onboarding/PROTOCOLO_SAEB.md) |
 | ver o desenho metodológico completo | [`protocolo_saeb/PROTOCOLO.md`](protocolo_saeb/PROTOCOLO.md) |
 | rodar o juiz automático | [`protocolo_saeb/GEVAL.md`](protocolo_saeb/GEVAL.md) |
-| contribuir com código ou texto | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| continuar o projeto em um repositório próprio | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
 
 ## Modelo avaliado
 

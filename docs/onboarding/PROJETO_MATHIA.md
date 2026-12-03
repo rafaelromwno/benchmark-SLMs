@@ -106,4 +106,4 @@ As frentes em aberto estão listadas na trilha do [README do onboarding](README.
 3. **Análise:** concordância entre juiz e professores (AC1, κ, α), triagem e taxonomia de falhas.
 4. **Escrita:** versão revisada do artigo, respeitando o prazo e a política de cada workshop.
 
-Se algo aqui estiver desatualizado, abra uma issue ou um pull request.
+Se algo aqui estiver desatualizado, corrija no seu repositório e, se fizer sentido, avise a coordenação.
